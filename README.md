@@ -1,5 +1,7 @@
 # Dessert That Lifts: 30g Protein Bowl
 
+[![make.fun](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
+
 ![Rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/gunawanp-ux/protein-bowl-20261225/rank.svg)
 ![Reward](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/gunawanp-ux/protein-bowl-20261225/reward.svg)
 
